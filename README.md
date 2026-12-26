@@ -11,7 +11,7 @@ Both official Gruvbox palettes and all three contrast levels are included:
 
 ```elisp
 (use-package gruvbox-themes
-  :load-path "/path/to/gruvbox-themes/"
+  :vc (:url "https://github.com/xuchengpeng/gruvbox-themes")
   :config
   (setq modus-themes-to-toggle '(gruvbox-dark-medium gruvbox-light-medium))
   (gruvbox-themes-take-over-modus-themes-mode 1)

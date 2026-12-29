@@ -1,11 +1,13 @@
 # gruvbox-themes
 
-[Gruvbox](https://github.com/morhetz/gruvbox) themes for GNU Emacs, built as derivatives of [modus-themes](https://github.com/protesilaos/modus-themes) (5.0 or newer).
+[Gruvbox](https://github.com/morhetz/gruvbox) and [Gruvbox Material](https://github.com/sainnhe/gruvbox-material) themes for GNU Emacs, built as derivatives of [modus-themes](https://github.com/protesilaos/modus-themes) (5.0 or newer).
 
-Both official Gruvbox palettes and all three contrast levels are included:
+Both Gruvbox and Gruvbox Material palettes, in dark and light variants with all three contrast levels, are included:
 
 - `gruvbox-dark-hard`, `gruvbox-dark-medium`, `gruvbox-dark-soft`
 - `gruvbox-light-hard`, `gruvbox-light-medium`, `gruvbox-light-soft`
+- `gruvbox-material-dark-hard`, `gruvbox-material-dark-medium`, `gruvbox-material-dark-soft`
+- `gruvbox-material-light-hard`, `gruvbox-material-light-medium`, `gruvbox-material-light-soft`
 
 ## Install
 
@@ -13,9 +15,9 @@ Both official Gruvbox palettes and all three contrast levels are included:
 (use-package gruvbox-themes
   :vc (:url "https://github.com/xuchengpeng/gruvbox-themes")
   :config
-  (setq modus-themes-to-toggle '(gruvbox-dark-medium gruvbox-light-medium))
+  (setq modus-themes-to-toggle '(gruvbox-material-dark-medium gruvbox-material-light-medium))
   (gruvbox-themes-take-over-modus-themes-mode 1)
-  (modus-themes-load-theme 'gruvbox-dark-medium)
+  (modus-themes-load-theme 'gruvbox-material-dark-medium)
   (keymap-global-set "<f5>" #'modus-themes-toggle))
 ```
 
@@ -39,7 +41,8 @@ To customize faces of other packages:
      `(echo-bar-green-face ((t :foreground ,green)))
      `(echo-bar-yellow-face ((t :foreground ,yellow)))
      `(echo-bar-blue-face ((t :foreground ,blue)))
-     `(echo-bar-aqua-face ((t :foreground ,aqua)))
-     `(echo-bar-gray-face ((t :foreground ,gray))))))
+     `(echo-bar-magenta-face ((t :foreground ,magenta)))
+     `(echo-bar-cyan-face ((t :foreground ,cyan)))
+     `(echo-bar-gray-face ((t :foreground ,fg-dim))))))
 (add-hook 'modus-themes-after-load-theme-hook #'+gruvbox-custom-faces)
 ```

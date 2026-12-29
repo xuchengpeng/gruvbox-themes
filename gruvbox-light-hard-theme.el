@@ -7,24 +7,40 @@
 (defconst gruvbox-light-hard-palette
   (modus-themes-generate-palette
    (gruvbox-themes-generate-palette
-    '((bg0 "#f9f5d7") ; light0_hard
-      (bg1 "#ebdbb2") ; light1
-      (bg2 "#d5c4a1") ; light2
-      (bg3 "#bdae93") ; light3
-      (bg4 "#a89984") ; light4
-      (gray "#928374") ; gray_244
-      (fg0 "#282828") ; dark0
-      (fg1 "#3c3836") ; dark1
-      (fg2 "#504945") ; dark2
-      (fg3 "#665c54") ; dark3
-      (fg4 "#7c6f64") ; dark4
-      (red "#9d0006") ; faded_red
-      (green "#79740e") ; faded_green
-      (yellow "#b57614") ; faded_yellow
-      (blue "#076678") ; faded_blue
-      (purple "#8f3f71") ; faded_purple
-      (aqua "#427b58") ; faded_aqua
-      (orange "#af3a03"))) ; faded_orange
+    '((bg_dim "#f3eac7")
+      (bg0 "#f9f5d7")
+      (bg1 "#f5edca")
+      (bg2 "#f3eac7")
+      (bg3 "#f2e5bc")
+      (bg4 "#eee0b7")
+      (bg5 "#ebdbb2")
+      (bg_statusline1 "#f5edca")
+      (bg_statusline2 "#f3eac7")
+      (bg_statusline3 "#eee0b7")
+      (bg_visual_red "#f0ddc3")
+      (bg_visual_yellow "#f9eabf")
+      (bg_visual_green "#dde5c2")
+      (bg_visual_blue "#d9e1cc")
+      (bg_visual_purple "#eee2d1")
+      (bg_diff_red "#f8e4c9")
+      (bg_diff_green "#e4edc8")
+      (bg_diff_blue "#e0e9d3")
+      (bg_current_word "#f3eac7")
+      (fg0 "#3c3836")
+      (fg1 "#3c3836")
+      (red "#9d0006")
+      (orange "#af3a03")
+      (yellow "#b57614")
+      (green "#79740e")
+      (aqua "#427b58")
+      (blue "#076678")
+      (purple "#8f3f71")
+      (bg_red "#ae5858")
+      (bg_green "#6f8352")
+      (bg_yellow "#a96b2c")
+      (grey0 "#a89984")
+      (grey1 "#928374")
+      (grey2 "#7c6f64")))
    nil
    nil
    gruvbox-themes-palette-common)

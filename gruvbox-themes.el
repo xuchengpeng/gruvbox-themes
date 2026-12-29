@@ -53,7 +53,7 @@
 
     (bg-tab-bar bg-alt)
     (bg-tab-current bg-main)
-    (bg-tab-other bg-dim)
+    (bg-tab-other bg4)
 
     (fg-link-symbolic aqua)
     (underline-link blue)

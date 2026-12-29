@@ -1,0 +1,85 @@
+gruvbox-material-dark-medium-theme.el
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+  s_f7899bef8ab5c8::t_bac50b789f58f4 1-9,11-42,44-66
+gruvbox-material-light-hard-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 1-9,11-42,44-66
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-dark-soft-theme.el
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+  s_f7899bef8ab5c8::t_bac50b789f58f4 11-42
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+gruvbox-light-medium-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 11-42
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+README.md
+  s_f7899bef8ab5c8::t_27edda389dcc92 3,5,9-10
+  h_76dde7977e1f21 18,20,44-46
+gruvbox-light-soft-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 11-42
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-light-hard-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 11-42
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-material-light-soft-theme.el
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_bac50b789f58f4 1-9,11-42,44-66
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-dark-medium-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 11-42
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-material-dark-soft-theme.el
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+  s_f7899bef8ab5c8::t_bac50b789f58f4 1-9,11-42,44-66
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+gruvbox-material-dark-hard-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 1-9,11-42,44-66
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-dark-hard-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 11-42
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-material-light-medium-theme.el
+  s_f7899bef8ab5c8::t_bac50b789f58f4 1-9,11-42,44-66
+  s_f7899bef8ab5c8::t_1b58726bb19924 43
+  s_f7899bef8ab5c8::t_6941f98b03ef8d 10
+gruvbox-themes.el
+  s_f7899bef8ab5c8::t_1416b840cc7d27 63,65
+  s_f7899bef8ab5c8::t_63add7940dd5ff 154,160,189,193,213
+  s_f7899bef8ab5c8::t_880ea44e0ab00c 234-236,238-241,246-247,251,254-256,267,269-270
+  s_f7899bef8ab5c8::t_a7c642e64ce976 73
+  s_f7899bef8ab5c8::t_9ed72b23005466 10-11,28-34
+  s_f7899bef8ab5c8::t_a2047b2c709a0c 15
+  s_f7899bef8ab5c8::t_d717e60435935c 268
+  s_f7899bef8ab5c8::t_b7c435d1cab86c 97,99,101,103
+  s_f7899bef8ab5c8::t_6065a079f1fbe4 83
+  s_f7899bef8ab5c8::t_bbb61105ace4ae 245
+  s_f7899bef8ab5c8::t_34ed9e455d443b 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "710a290432f8698618efd0aeacbf06f670a48f44",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": null
+    }
+  }
+}

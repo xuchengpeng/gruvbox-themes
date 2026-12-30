@@ -1,0 +1,23 @@
+gruvbox-themes.el
+  s_f7899bef8ab5c8::t_b6f4f6c6c39033 101
+  s_f7899bef8ab5c8::t_7e84cb369cd1b9 98-100,102,104-110,112
+  s_f7899bef8ab5c8::t_65a011200d5a19 103
+  s_f7899bef8ab5c8::t_fedf3629a920b6 111
+  s_f7899bef8ab5c8::t_43a07ad5e44b0d 97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "90de505bcc229889b88fa1227414f05e2a2b8e62",
+  "prompts": {},
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}

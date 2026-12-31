@@ -1,0 +1,19 @@
+README.md
+  s_f7899bef8ab5c8::t_038d772f70ce1e 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "11.20.1",
+  "base_commit_sha": "9623ad5935ff8e94fb86b93f9b36748fbeb4428c",
+  "prompts": {},
+  "sessions": {
+    "s_f7899bef8ab5c8": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5556ba6effea9XQu36Jkh7AOV",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "xucp <chuckxcp@qq.com>"
+    }
+  }
+}

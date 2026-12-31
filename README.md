@@ -13,7 +13,7 @@ Both Gruvbox and Gruvbox Material palettes, in dark and light variants with all 
 
 ```elisp
 (use-package gruvbox-themes
-  :vc (:url "https://github.com/xuchengpeng/gruvbox-themes")
+  :vc (:url "https://github.com/xucp/gruvbox-themes")
   :config
   (setq modus-themes-to-toggle '(gruvbox-material-dark-medium gruvbox-material-light-medium))
   (gruvbox-themes-take-over-modus-themes-mode 1)
